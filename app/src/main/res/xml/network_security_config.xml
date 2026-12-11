@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ev içindeki cihazların (TP-Link arayüzü, Home Assistant, go2rtc) çoğu şifresiz HTTP konuşur.
+  Yalnızca yerel ağ için düz HTTP'ye izin vermek idealdir; Android IP aralığı tanımlamaya izin
+  vermediği için burada genel izin verildi. İnternete giden tüm istekler yine HTTPS olmalı.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

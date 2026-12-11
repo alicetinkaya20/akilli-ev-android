@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Airfryer / fritöz gövdesi -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M6,5 Q6,3 8,3 L16,3 Q18,3 18,5 L18,18 Q18,20 16,20 L8,20 Q6,20 6,18 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Sepet ayırıcı çizgi -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M6,12 L18,12"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Sepet tutacağı -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M10,15.5 L14,15.5"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Üst kontrol düğmesi -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M12,7.5 L12,7.6"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

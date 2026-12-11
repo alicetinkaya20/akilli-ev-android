@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="180dp"
+    android:viewportWidth="220"
+    android:viewportHeight="180">
+    <!-- Arka yumuşak hale -->
+    <path
+        android:fillColor="#1A4FA3FF"
+        android:pathData="M110,18 A72,72 0 1,0 110,162 A72,72 0 1,0 110,18 Z" />
+    <path
+        android:fillColor="#147BE0B0"
+        android:pathData="M110,36 A54,54 0 1,0 110,144 A54,54 0 1,0 110,36 Z" />
+    <!-- Ev gövdesi -->
+    <path
+        android:fillColor="#FF181B21"
+        android:pathData="M62,92 L62,142 Q62,146 66,146 L154,146 Q158,146 158,142 L158,92 L110,54 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Çatı vurgusu -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,96 L110,48 L170,96"
+        android:strokeWidth="4"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Kapı -->
+    <path
+        android:fillColor="#FF22262E"
+        android:pathData="M98,146 L98,116 Q98,112 102,112 L118,112 Q122,112 122,116 L122,146 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF7BE0B0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Wi-Fi dalgaları (evin üstünde) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M96,38 A20,20 0 0,1 124,38"
+        android:strokeWidth="3"
+        android:strokeColor="#FF7BE0B0"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M86,28 A34,34 0 0,1 134,28"
+        android:strokeWidth="3"
+        android:strokeColor="#997BE0B0"
+        android:strokeLineCap="round" />
+    <!-- Küçük bağlantı düğümleri -->
+    <path
+        android:fillColor="#FF7BE0B0"
+        android:pathData="M110,82 A4,4 0 1,0 110,90 A4,4 0 1,0 110,82 Z" />
+    <path
+        android:fillColor="#FF4FA3FF"
+        android:pathData="M42,66 A3,3 0 1,0 42,72 A3,3 0 1,0 42,66 Z" />
+    <path
+        android:fillColor="#FF7BE0B0"
+        android:pathData="M178,62 A3.5,3.5 0 1,0 178,69 A3.5,3.5 0 1,0 178,62 Z" />
+    <!-- Zemin çizgisi -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M40,148 L180,148"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF2E3542"
+        android:strokeLineCap="round" />
+</vector>

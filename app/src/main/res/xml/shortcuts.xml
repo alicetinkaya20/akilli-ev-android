@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="scene_leave"
+        android:enabled="true"
+        android:icon="@drawable/ic_dev_vacuum"
+        android:shortcutShortLabel="@string/shortcut_leave">
+        <intent
+            android:action="com.akilliev.app.SHORTCUT_SCENE"
+            android:targetPackage="com.akilliev.app"
+            android:targetClass="com.akilliev.app.MainActivity">
+            <extra android:name="scene_icon" android:value="LEAVE" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="scene_arrive"
+        android:enabled="true"
+        android:icon="@drawable/ic_dev_ac"
+        android:shortcutShortLabel="@string/shortcut_arrive">
+        <intent
+            android:action="com.akilliev.app.SHORTCUT_SCENE"
+            android:targetPackage="com.akilliev.app"
+            android:targetClass="com.akilliev.app.MainActivity">
+            <extra android:name="scene_icon" android:value="ARRIVE" />
+        </intent>
+    </shortcut>
+</shortcuts>

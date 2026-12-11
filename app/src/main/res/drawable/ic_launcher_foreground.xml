@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        Akıllı Evim adaptif uygulama ikonu (108dp kanvas, 66dp güvenli alan: x/y 21..87).
+        Ev silueti (#4FA3FF) + çatıdan yükselen Wi-Fi bağlantı dalgaları (#7BE0B0).
+    -->
+    <!-- Ev gövdesi ve çatısı (açık tepe ile Wi-Fi'a yer bırakır) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M31,54 L31,74 Q31,77 34,77 L74,77 Q77,77 77,74 L77,54"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M26,56 L45,40 M63,40 L82,56"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Merkez akıllı düğüm noktası -->
+    <path
+        android:fillColor="#FF7BE0B0"
+        android:pathData="M54,59 A4,4 0 1,0 54,67 A4,4 0 1,0 54,59 Z" />
+    <!-- Wi-Fi bağlantı dalgaları -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M45,51 A13,13 0 0,1 63,51"
+        android:strokeWidth="4"
+        android:strokeColor="#FF7BE0B0"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M39,43 A22,22 0 0,1 69,43"
+        android:strokeWidth="4"
+        android:strokeColor="#CC7BE0B0"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M46,33 A14,14 0 0,1 62,33"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Akıllı Cetinkaya</string>
+    <string name="shortcut_leave">Evden çıkıyorum</string>
+    <string name="shortcut_arrive">Eve geldim</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Yatak Odası: yatak -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M3,18 L3,8 M21,18 L21,13 Q21,11 19,11 L3,11 M3,15 L21,15"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4FA3FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M6,11 L6,9 Q6,8 7,8 L10,8 Q11,8 11,9 L11,11"
+        android:strokeWidth="2"
+        android:strokeColor="#FF7BE0B0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
